@@ -1,7 +1,7 @@
 Situatietypen in het bestand:
   AbnormalTraffic: 1
   GeneralInstructionOrMessageToRoadUsers: 1
-  GeneralNetworkManagement: 3
+  GeneralNetworkManagement: 4
   GeneralObstruction: 2
   ReroutingManagement: 61
   RoadOrCarriagewayOrLaneManagement: 705
