@@ -6,6 +6,6 @@ Situatietypen in het bestand:
   ReroutingManagement: 44
   RoadOrCarriagewayOrLaneManagement: 603
   SpeedManagement: 75
-  VehicleObstruction: 54
+  VehicleObstruction: 49
 Herkende files: 1
 Locaties in VILD: 11483
