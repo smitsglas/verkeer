@@ -3,10 +3,9 @@ Situatietypen in het bestand:
   Accident: 3
   GeneralInstructionOrMessageToRoadUsers: 1
   GeneralNetworkManagement: 3
-  GeneralObstruction: 8
-  MaintenanceWorks: 1
+  GeneralObstruction: 7
   ReroutingManagement: 109
-  RoadOrCarriagewayOrLaneManagement: 879
+  RoadOrCarriagewayOrLaneManagement: 881
   ServiceDisruption: 1
   SpeedManagement: 141
   VehicleObstruction: 129
