@@ -3,9 +3,9 @@ Situatietypen in het bestand:
   Accident: 1
   GeneralNetworkManagement: 22
   GeneralObstruction: 2
-  ReroutingManagement: 107
-  RoadOrCarriagewayOrLaneManagement: 559
+  ReroutingManagement: 108
+  RoadOrCarriagewayOrLaneManagement: 558
   SpeedManagement: 173
-  VehicleObstruction: 88
+  VehicleObstruction: 89
 Herkende files: 22
 Locaties in VILD: 11483
