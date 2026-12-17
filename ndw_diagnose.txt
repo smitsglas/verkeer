@@ -1,11 +1,11 @@
 Situatietypen in het bestand:
-  AbnormalTraffic: 88
+  AbnormalTraffic: 93
   Accident: 38
-  GeneralNetworkManagement: 16
-  GeneralObstruction: 19
+  GeneralNetworkManagement: 21
+  GeneralObstruction: 16
   ReroutingManagement: 31
   RoadOrCarriagewayOrLaneManagement: 355
   SpeedManagement: 76
-  VehicleObstruction: 174
-Herkende files: 88
+  VehicleObstruction: 185
+Herkende files: 93
 Locaties in VILD: 11483
