@@ -1,8 +1,10 @@
 Situatietypen in het bestand:
   AbnormalTraffic: 7
+  Accident: 1
   GeneralNetworkManagement: 1
+  GeneralObstruction: 1
   ReroutingManagement: 27
-  RoadOrCarriagewayOrLaneManagement: 250
+  RoadOrCarriagewayOrLaneManagement: 251
   SpeedManagement: 71
   VehicleObstruction: 14
 Herkende files: 7
