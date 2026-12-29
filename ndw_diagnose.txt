@@ -4,7 +4,7 @@ Situatietypen in het bestand:
   GeneralNetworkManagement: 9
   GeneralObstruction: 15
   ReroutingManagement: 24
-  RoadOrCarriagewayOrLaneManagement: 300
+  RoadOrCarriagewayOrLaneManagement: 299
   SpeedManagement: 68
   VehicleObstruction: 107
 Herkende files: 10
